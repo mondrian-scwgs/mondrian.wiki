@@ -8,5 +8,5 @@
 
 - [Contribute](contribute)
   - [wdl conventions](wdl_conventions)
-  - [python conventions](python)_conventions) 
+  - [python conventions](python_conventions) 
   - [issue tracker](issue_tracker)
