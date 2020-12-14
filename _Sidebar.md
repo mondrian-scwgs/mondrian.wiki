@@ -7,6 +7,6 @@
   - [lsf](lsf.md)
 
 - [Contribute](contribute)
-  - [wdl conventions](wdl_conventions)
-  - [python conventions](python_conventions) 
-  - [issue tracker](issue_tracker)
+  - [wdl conventions](wdl conventions)
+  - [python conventions](python conventions) 
+  - [issue tracker](issue tracker)
